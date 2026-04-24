@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-RURI960704HMCBDS08
+RURI960704HMCBDS08
